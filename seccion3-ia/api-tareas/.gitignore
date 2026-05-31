@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Environment variables (usar .env.example como referencia)
+.env
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Coverage
+coverage/
+
+# macOS
+.DS_Store
